@@ -1,0 +1,89 @@
+﻿======================================================================
+Problem 3 (deep): denoising autoencoder
+device: cuda | GPU: NVIDIA GeForce RTX 3050 Laptop GPU | QUICK mode: False
+======================================================================
+
+--- feature set: sky ---
+trial  1/30  val loss 0.1113  epochs 13  {'hidden': 1024, 'depth': 4, 'noise': 0.05, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 128}
+trial  2/30  val loss 0.0377  epochs 42  {'hidden': 1024, 'depth': 4, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 128}
+trial  3/30  val loss 0.0294  epochs 21  {'hidden': 512, 'depth': 3, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 128}
+trial  4/30  val loss 0.1396  epochs 58  {'hidden': 512, 'depth': 5, 'noise': 0.05, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 256}
+trial  5/30  val loss 0.0533  epochs 55  {'hidden': 512, 'depth': 4, 'noise': 0.1, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 256}
+trial  6/30  val loss 0.0721  epochs 23  {'hidden': 1024, 'depth': 4, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 256}
+trial  7/30  val loss 0.0371  epochs 24  {'hidden': 512, 'depth': 3, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 256}
+trial  8/30  val loss 0.1375  epochs  9  {'hidden': 1024, 'depth': 4, 'noise': 0.05, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 64}
+trial  9/30  val loss 0.0306  epochs 11  {'hidden': 2048, 'depth': 3, 'noise': 0.05, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 64}
+trial 10/30  val loss 0.0662  epochs 28  {'hidden': 512, 'depth': 4, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 128}
+trial 11/30  val loss 0.0251  epochs 58  {'hidden': 2048, 'depth': 4, 'noise': 0.2, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 256}
+trial 12/30  val loss 0.1419  epochs 30  {'hidden': 512, 'depth': 5, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 64}
+trial 13/30  val loss 0.1020  epochs 13  {'hidden': 2048, 'depth': 4, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 64}
+trial 14/30  val loss 0.0906  epochs 12  {'hidden': 512, 'depth': 3, 'noise': 0.05, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 64}
+trial 15/30  val loss 0.1139  epochs 58  {'hidden': 512, 'depth': 5, 'noise': 0.05, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64}
+trial 16/30  val loss 0.1575  epochs 38  {'hidden': 2048, 'depth': 5, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 256}
+trial 17/30  val loss 0.0458  epochs 17  {'hidden': 512, 'depth': 3, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 128}
+trial 18/30  val loss 0.1693  epochs 24  {'hidden': 1024, 'depth': 5, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 128}
+trial 19/30  val loss 0.1137  epochs  7  {'hidden': 2048, 'depth': 3, 'noise': 0.1, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 64}
+trial 20/30  val loss 0.1486  epochs 57  {'hidden': 512, 'depth': 5, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 128}
+trial 21/30  val loss 0.0313  epochs 60  {'hidden': 512, 'depth': 4, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64}
+trial 22/30  val loss 0.0587  epochs  8  {'hidden': 2048, 'depth': 3, 'noise': 0.05, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64}
+trial 23/30  val loss 0.0714  epochs 12  {'hidden': 2048, 'depth': 3, 'noise': 0.2, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 64}
+trial 24/30  val loss 0.0105  epochs 28  {'hidden': 1024, 'depth': 3, 'noise': 0.05, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64}
+trial 25/30  val loss 0.0153  epochs 18  {'hidden': 2048, 'depth': 3, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 256}
+trial 26/30  val loss 0.1296  epochs 57  {'hidden': 512, 'depth': 5, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 64}
+trial 27/30  val loss 0.0458  epochs 17  {'hidden': 512, 'depth': 3, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 128}
+trial 28/30  val loss 0.0371  epochs 24  {'hidden': 512, 'depth': 3, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 256}
+trial 29/30  val loss 0.1483  epochs 60  {'hidden': 512, 'depth': 5, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 128}
+trial 30/30  val loss 0.0912  epochs 19  {'hidden': 2048, 'depth': 4, 'noise': 0.2, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64}
+best setting: {'hidden': 1024, 'depth': 3, 'noise': 0.05, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64} | val loss 0.0105
+d = 2 {'recon_MSE_test': 0.2049, 'accuracy': 0.8824, 'balanced_acc': 0.6253, 'macro_F1': 0.6095}
+d = 5 {'recon_MSE_test': 0.0751, 'accuracy': 0.8934, 'balanced_acc': 0.7075, 'macro_F1': 0.6998}
+d = 10 {'recon_MSE_test': 0.0115, 'accuracy': 0.8875, 'balanced_acc': 0.7122, 'macro_F1': 0.6956}
+d = 15 {'recon_MSE_test': 0.0056, 'accuracy': 0.9091, 'balanced_acc': 0.7548, 'macro_F1': 0.7598}
+
+--- feature set: power ---
+trial  1/30  val loss 0.0951  epochs 17  {'hidden': 1024, 'depth': 4, 'noise': 0.05, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 128}
+trial  2/30  val loss 0.0439  epochs 35  {'hidden': 1024, 'depth': 4, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 128}
+trial  3/30  val loss 0.0482  epochs 14  {'hidden': 512, 'depth': 3, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 128}
+trial  4/30  val loss 0.1298  epochs 58  {'hidden': 512, 'depth': 5, 'noise': 0.05, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 256}
+trial  5/30  val loss 0.0584  epochs 58  {'hidden': 512, 'depth': 4, 'noise': 0.1, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 256}
+trial  6/30  val loss 0.0896  epochs 31  {'hidden': 1024, 'depth': 4, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 256}
+trial  7/30  val loss 0.0405  epochs 18  {'hidden': 512, 'depth': 3, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 256}
+trial  8/30  val loss 0.1002  epochs 27  {'hidden': 1024, 'depth': 4, 'noise': 0.05, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 64}
+trial  9/30  val loss 0.0375  epochs 16  {'hidden': 2048, 'depth': 3, 'noise': 0.05, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 64}
+trial 10/30  val loss 0.0683  epochs 27  {'hidden': 512, 'depth': 4, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 128}
+trial 11/30  val loss 0.0410  epochs 26  {'hidden': 2048, 'depth': 4, 'noise': 0.2, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 256}
+trial 12/30  val loss 0.2027  epochs 37  {'hidden': 512, 'depth': 5, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 64}
+trial 13/30  val loss 0.0569  epochs 20  {'hidden': 2048, 'depth': 4, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 64}
+trial 14/30  val loss 0.0418  epochs 22  {'hidden': 512, 'depth': 3, 'noise': 0.05, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 64}
+trial 15/30  val loss 0.2127  epochs 59  {'hidden': 512, 'depth': 5, 'noise': 0.05, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64}
+trial 16/30  val loss 0.3004  epochs 17  {'hidden': 2048, 'depth': 5, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 256}
+trial 17/30  val loss 0.0596  epochs 14  {'hidden': 512, 'depth': 3, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 128}
+trial 18/30  val loss 0.1999  epochs 39  {'hidden': 1024, 'depth': 5, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 128}
+trial 19/30  val loss 0.1053  epochs  8  {'hidden': 2048, 'depth': 3, 'noise': 0.1, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 64}
+trial 20/30  val loss 0.2646  epochs 57  {'hidden': 512, 'depth': 5, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 128}
+trial 21/30  val loss 0.0483  epochs 57  {'hidden': 512, 'depth': 4, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64}
+trial 22/30  val loss 0.0401  epochs 11  {'hidden': 2048, 'depth': 3, 'noise': 0.05, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64}
+trial 23/30  val loss 0.0835  epochs  8  {'hidden': 2048, 'depth': 3, 'noise': 0.2, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 64}
+trial 24/30  val loss 0.0162  epochs 26  {'hidden': 1024, 'depth': 3, 'noise': 0.05, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64}
+trial 25/30  val loss 0.0281  epochs 18  {'hidden': 2048, 'depth': 3, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 256}
+trial 26/30  val loss 0.2325  epochs 58  {'hidden': 512, 'depth': 5, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 64}
+trial 27/30  val loss 0.0596  epochs 14  {'hidden': 512, 'depth': 3, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 128}
+trial 28/30  val loss 0.0405  epochs 18  {'hidden': 512, 'depth': 3, 'noise': 0.2, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 256}
+trial 29/30  val loss 0.1697  epochs 56  {'hidden': 512, 'depth': 5, 'noise': 0.1, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 128}
+trial 30/30  val loss 0.0803  epochs 21  {'hidden': 2048, 'depth': 4, 'noise': 0.2, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64}
+best setting: {'hidden': 1024, 'depth': 3, 'noise': 0.05, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64} | val loss 0.0162
+d = 2 {'recon_MSE_test': 0.1926, 'linear_RMSE': 42.2922, 'linear_nRMSE': 0.1656, 'linear_MAE': 34.7705, 'forest_RMSE': 19.9041, 'forest_nRMSE': 0.0779, 'forest_MAE': 13.9263}
+d = 5 {'recon_MSE_test': 0.0746, 'linear_RMSE': 30.0219, 'linear_nRMSE': 0.1176, 'linear_MAE': 23.6222, 'forest_RMSE': 16.0747, 'forest_nRMSE': 0.063, 'forest_MAE': 10.4334}
+d = 10 {'recon_MSE_test': 0.0139, 'linear_RMSE': 19.4201, 'linear_nRMSE': 0.0761, 'linear_MAE': 14.4874, 'forest_RMSE': 14.7945, 'forest_nRMSE': 0.0579, 'forest_MAE': 9.5006}
+d = 15 {'recon_MSE_test': 0.0052, 'linear_RMSE': 17.2975, 'linear_nRMSE': 0.0677, 'linear_MAE': 12.1019, 'forest_RMSE': 14.6058, 'forest_nRMSE': 0.0572, 'forest_MAE': 9.2712}
+features      inputs  d  accuracy  balanced_acc  macro_F1  recon_MSE_test  linear_RMSE  linear_nRMSE  linear_MAE  forest_RMSE  forest_nRMSE  forest_MAE
+     sky         raw 28    0.9262        0.8373    0.8127             NaN          NaN           NaN         NaN          NaN           NaN         NaN
+     sky autoencoder  2    0.8824        0.6253    0.6095          0.2049          NaN           NaN         NaN          NaN           NaN         NaN
+     sky autoencoder  5    0.8934        0.7075    0.6998          0.0751          NaN           NaN         NaN          NaN           NaN         NaN
+     sky autoencoder 10    0.8875        0.7122    0.6956          0.0115          NaN           NaN         NaN          NaN           NaN         NaN
+     sky autoencoder 15    0.9091        0.7548    0.7598          0.0056          NaN           NaN         NaN          NaN           NaN         NaN
+   power         raw 33       NaN           NaN       NaN             NaN      13.1354        0.0514      7.4329      12.1275        0.0475      5.8027
+   power autoencoder  2       NaN           NaN       NaN          0.1926      42.2922        0.1656     34.7705      19.9041        0.0779     13.9263
+   power autoencoder  5       NaN           NaN       NaN          0.0746      30.0219        0.1176     23.6222      16.0747        0.0630     10.4334
+   power autoencoder 10       NaN           NaN       NaN          0.0139      19.4201        0.0761     14.4874      14.7945        0.0579      9.5006
+   power autoencoder 15       NaN           NaN       NaN          0.0052      17.2975        0.0677     12.1019      14.6058        0.0572      9.2712

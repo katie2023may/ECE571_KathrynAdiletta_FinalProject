@@ -1,0 +1,12 @@
+,value
+kind,cnn
+hidden,256
+layers,4
+dropout,0.2
+bidirectional,False
+lr,0.001
+weight_decay,0.01
+batch_size,64
+clip,1.0
+balanced,False
+epochs,2

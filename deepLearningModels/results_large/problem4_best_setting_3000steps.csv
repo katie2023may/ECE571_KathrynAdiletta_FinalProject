@@ -1,0 +1,12 @@
+,value
+kind,gru
+hidden,256
+layers,4
+dropout,0.1
+bidirectional,True
+lr,0.001
+weight_decay,0.01
+batch_size,128
+clip,1.0
+balanced,False
+all_labels_macro_F1,0.7260654333349046

@@ -1,0 +1,47 @@
+﻿======================================================================
+Problem 4 (deep): semi-supervised sky classification
+device: cuda | GPU: NVIDIA GeForce RTX 3050 Laptop GPU | QUICK mode: False
+======================================================================
+windows: train (9633, 12, 28) | test (2412, 12, 28)
+trial  1/30  val loss 0.2983  epochs  7  {'kind': 'transformer', 'hidden': 256, 'layers': 2, 'dropout': 0.2, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 128, 'clip': 1.0, 'balanced': False}
+trial  2/30  val loss 0.2727  epochs  3  {'kind': 'lstm', 'hidden': 256, 'layers': 2, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 256, 'clip': 1.0, 'balanced': True}
+trial  3/30  val loss 0.2916  epochs  2  {'kind': 'gru', 'hidden': 512, 'layers': 2, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.01, 'batch_size': 64, 'clip': 1.0, 'balanced': True}
+trial  4/30  val loss 0.2761  epochs  6  {'kind': 'cnn', 'hidden': 512, 'layers': 4, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.01, 'batch_size': 128, 'clip': 1.0, 'balanced': False}
+trial  5/30  val loss 0.2912  epochs  2  {'kind': 'gru', 'hidden': 512, 'layers': 3, 'dropout': 0.3, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 128, 'clip': 1.0, 'balanced': True}
+trial  6/30  val loss 0.2795  epochs 18  {'kind': 'gru', 'hidden': 128, 'layers': 4, 'dropout': 0.1, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.01, 'batch_size': 128, 'clip': 1.0, 'balanced': False}
+trial  7/30  val loss 0.2843  epochs  2  {'kind': 'cnn', 'hidden': 512, 'layers': 3, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 256, 'clip': 1.0, 'balanced': True}
+trial  8/30  val loss 0.2902  epochs  5  {'kind': 'lstm', 'hidden': 512, 'layers': 4, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 256, 'clip': 1.0, 'balanced': True}
+trial  9/30  val loss 0.3036  epochs 12  {'kind': 'lstm', 'hidden': 256, 'layers': 2, 'dropout': 0.1, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.01, 'batch_size': 256, 'clip': 1.0, 'balanced': True}
+trial 10/30  val loss 0.2884  epochs 12  {'kind': 'gru', 'hidden': 128, 'layers': 4, 'dropout': 0.1, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.0001, 'batch_size': 256, 'clip': 1.0, 'balanced': True}
+trial 11/30  val loss 0.2781  epochs  2  {'kind': 'lstm', 'hidden': 128, 'layers': 4, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 128, 'clip': 1.0, 'balanced': True}
+trial 12/30  val loss 0.2548  epochs  9  {'kind': 'gru', 'hidden': 256, 'layers': 4, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 128, 'clip': 1.0, 'balanced': False}
+trial 13/30  val loss 0.2619  epochs  3  {'kind': 'gru', 'hidden': 512, 'layers': 3, 'dropout': 0.1, 'bidirectional': False, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 128, 'clip': 1.0, 'balanced': False}
+trial 14/30  val loss 0.2682  epochs 11  {'kind': 'gru', 'hidden': 128, 'layers': 4, 'dropout': 0.1, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 256, 'clip': 1.0, 'balanced': False}
+trial 15/30  val loss 0.2779  epochs  3  {'kind': 'gru', 'hidden': 512, 'layers': 2, 'dropout': 0.3, 'bidirectional': False, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 128, 'clip': 1.0, 'balanced': False}
+trial 16/30  val loss 0.2673  epochs  8  {'kind': 'gru', 'hidden': 128, 'layers': 2, 'dropout': 0.3, 'bidirectional': False, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 256, 'clip': 1.0, 'balanced': False}
+trial 17/30  val loss 0.3527  epochs  7  {'kind': 'transformer', 'hidden': 512, 'layers': 2, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.0001, 'batch_size': 256, 'clip': 1.0, 'balanced': True}
+trial 18/30  val loss 0.3135  epochs 13  {'kind': 'transformer', 'hidden': 128, 'layers': 2, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.0001, 'weight_decay': 0.01, 'batch_size': 64, 'clip': 1.0, 'balanced': False}
+trial 19/30  val loss 0.2609  epochs  2  {'kind': 'cnn', 'hidden': 256, 'layers': 4, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 64, 'clip': 1.0, 'balanced': False}
+trial 20/30  val loss 0.2989  epochs  4  {'kind': 'lstm', 'hidden': 256, 'layers': 4, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 256, 'clip': 1.0, 'balanced': False}
+trial 21/30  val loss 0.2852  epochs  6  {'kind': 'transformer', 'hidden': 512, 'layers': 3, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 128, 'clip': 1.0, 'balanced': False}
+trial 22/30  val loss 0.2576  epochs  6  {'kind': 'gru', 'hidden': 256, 'layers': 4, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 256, 'clip': 1.0, 'balanced': False}
+trial 23/30  val loss 0.2828  epochs  4  {'kind': 'lstm', 'hidden': 256, 'layers': 3, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 256, 'clip': 1.0, 'balanced': True}
+trial 24/30  val loss 0.2995  epochs 17  {'kind': 'transformer', 'hidden': 512, 'layers': 3, 'dropout': 0.3, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.01, 'batch_size': 64, 'clip': 1.0, 'balanced': False}
+trial 25/30  val loss 0.2832  epochs  4  {'kind': 'lstm', 'hidden': 128, 'layers': 4, 'dropout': 0.2, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 256, 'clip': 1.0, 'balanced': False}
+trial 26/30  val loss 0.3234  epochs 11  {'kind': 'transformer', 'hidden': 512, 'layers': 4, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.001, 'batch_size': 64, 'clip': 1.0, 'balanced': False}
+trial 27/30  val loss 0.3654  epochs 14  {'kind': 'transformer', 'hidden': 512, 'layers': 3, 'dropout': 0.3, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.001, 'batch_size': 128, 'clip': 1.0, 'balanced': True}
+trial 28/30  val loss 0.2926  epochs  1  {'kind': 'gru', 'hidden': 256, 'layers': 2, 'dropout': 0.3, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 64, 'clip': 1.0, 'balanced': True}
+trial 29/30  val loss 0.2869  epochs  9  {'kind': 'cnn', 'hidden': 128, 'layers': 2, 'dropout': 0.1, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 256, 'clip': 1.0, 'balanced': False}
+trial 30/30  val loss 0.2723  epochs  5  {'kind': 'gru', 'hidden': 512, 'layers': 4, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.01, 'batch_size': 64, 'clip': 1.0, 'balanced': True}
+best setting: {'kind': 'gru', 'hidden': 256, 'layers': 4, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 128, 'clip': 1.0, 'balanced': False} | val loss 0.2548
+100% of labels: macro-F1 0.726 +/- 0.017
+p = 0.1 | supervised-only 0.746 +/- 0.008 | consistency 0.737 +/- 0.022 | gain -0.009
+p = 0.3 | supervised-only 0.758 +/- 0.008 | consistency 0.743 +/- 0.010 | gain -0.015
+p = 0.5 | supervised-only 0.737 +/- 0.007 | consistency 0.736 +/- 0.011 | gain -0.000
+                                  method  labeled fraction  macro-F1   std   gain
+           deep network, supervised-only               0.1     0.746 0.008    NaN
+deep network, consistency regularization               0.1     0.737 0.022 -0.009
+           deep network, supervised-only               0.3     0.758 0.008    NaN
+deep network, consistency regularization               0.3     0.743 0.010 -0.015
+           deep network, supervised-only               0.5     0.737 0.007    NaN
+deep network, consistency regularization               0.5     0.736 0.011 -0.000

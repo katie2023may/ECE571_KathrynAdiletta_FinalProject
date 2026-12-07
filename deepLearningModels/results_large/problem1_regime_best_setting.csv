@@ -1,0 +1,12 @@
+,value
+kind,lstm
+hidden,256
+layers,3
+dropout,0.3
+bidirectional,True
+lr,0.001
+weight_decay,0.001
+batch_size,256
+clip,1.0
+balanced,True
+epochs,4

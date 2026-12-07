@@ -1,0 +1,59 @@
+======================================================================
+Problem 5 (deep): transfer Davis -> Amherst
+device: cuda | GPU: Tesla T4 | QUICK mode: False
+======================================================================
+Davis windows (24101, 12, 33) | Amherst pool (9630, 12, 33) | Amherst test (2411, 12, 33)
+trial  1/30  val loss 0.0505  epochs 11  {'kind': 'transformer', 'hidden': 256, 'layers': 2, 'dropout': 0.2, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 128, 'clip': 1.0}
+trial  2/30  val loss 0.0499  epochs  9  {'kind': 'lstm', 'hidden': 512, 'layers': 2, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.01, 'batch_size': 128, 'clip': 1.0}
+trial  3/30  val loss 0.0517  epochs  4  {'kind': 'cnn', 'hidden': 128, 'layers': 4, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.01, 'batch_size': 64, 'clip': 1.0}
+trial  4/30  val loss 0.0540  epochs  7  {'kind': 'transformer', 'hidden': 256, 'layers': 4, 'dropout': 0.3, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 128, 'clip': 1.0}
+trial  5/30  val loss 0.0467  epochs 11  {'kind': 'gru', 'hidden': 512, 'layers': 2, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 256, 'clip': 1.0}
+trial  6/30  val loss 0.0696  epochs  9  {'kind': 'transformer', 'hidden': 256, 'layers': 2, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 64, 'clip': 1.0}
+trial  7/30  val loss 0.0498  epochs 31  {'kind': 'lstm', 'hidden': 128, 'layers': 4, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.001, 'batch_size': 256, 'clip': 1.0}
+trial  8/30  val loss 0.0464  epochs  4  {'kind': 'gru', 'hidden': 256, 'layers': 4, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 256, 'clip': 1.0}
+trial  9/30  val loss 0.0752  epochs  3  {'kind': 'cnn', 'hidden': 256, 'layers': 2, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.01, 'batch_size': 64, 'clip': 1.0}
+trial 10/30  val loss 0.0477  epochs  9  {'kind': 'lstm', 'hidden': 128, 'layers': 2, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64, 'clip': 1.0}
+trial 11/30  val loss 0.0482  epochs  2  {'kind': 'lstm', 'hidden': 128, 'layers': 2, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 128, 'clip': 1.0}
+trial 12/30  val loss 0.0509  epochs  2  {'kind': 'lstm', 'hidden': 512, 'layers': 4, 'dropout': 0.2, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.001, 'batch_size': 256, 'clip': 1.0}
+trial 13/30  val loss 0.0485  epochs  2  {'kind': 'gru', 'hidden': 256, 'layers': 4, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 128, 'clip': 1.0}
+trial 14/30  val loss 0.0519  epochs  2  {'kind': 'lstm', 'hidden': 128, 'layers': 4, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 128, 'clip': 1.0}
+trial 15/30  val loss 0.0472  epochs  8  {'kind': 'cnn', 'hidden': 256, 'layers': 2, 'dropout': 0.1, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 64, 'clip': 1.0}
+trial 16/30  val loss 0.0500  epochs  9  {'kind': 'gru', 'hidden': 128, 'layers': 4, 'dropout': 0.1, 'bidirectional': False, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 128, 'clip': 1.0}
+trial 17/30  val loss 0.0491  epochs  5  {'kind': 'gru', 'hidden': 512, 'layers': 2, 'dropout': 0.1, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 128, 'clip': 1.0}
+trial 18/30  val loss 0.0455  epochs  7  {'kind': 'gru', 'hidden': 512, 'layers': 2, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 128, 'clip': 1.0}
+trial 19/30  val loss 0.0472  epochs  9  {'kind': 'lstm', 'hidden': 128, 'layers': 4, 'dropout': 0.2, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch_size': 64, 'clip': 1.0}
+trial 20/30  val loss 0.0468  epochs 18  {'kind': 'gru', 'hidden': 512, 'layers': 2, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.0001, 'weight_decay': 0.001, 'batch_size': 128, 'clip': 1.0}
+trial 21/30  val loss 0.0507  epochs 12  {'kind': 'lstm', 'hidden': 512, 'layers': 4, 'dropout': 0.1, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 64, 'clip': 1.0}
+trial 22/30  val loss 0.0625  epochs 34  {'kind': 'cnn', 'hidden': 128, 'layers': 4, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.001, 'batch_size': 256, 'clip': 1.0}
+trial 23/30  val loss 0.0616  epochs 12  {'kind': 'cnn', 'hidden': 512, 'layers': 3, 'dropout': 0.2, 'bidirectional': True, 'lr': 0.0001, 'weight_decay': 0.01, 'batch_size': 256, 'clip': 1.0}
+trial 24/30  val loss 0.0632  epochs  2  {'kind': 'transformer', 'hidden': 512, 'layers': 2, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.001, 'weight_decay': 0.001, 'batch_size': 64, 'clip': 1.0}
+trial 25/30  val loss 0.0496  epochs 14  {'kind': 'transformer', 'hidden': 256, 'layers': 4, 'dropout': 0.2, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 256, 'clip': 1.0}
+trial 26/30  val loss 0.0596  epochs  4  {'kind': 'cnn', 'hidden': 256, 'layers': 4, 'dropout': 0.2, 'bidirectional': False, 'lr': 0.0001, 'weight_decay': 0.01, 'batch_size': 64, 'clip': 1.0}
+trial 27/30  val loss 0.0474  epochs 17  {'kind': 'lstm', 'hidden': 128, 'layers': 2, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.0003, 'weight_decay': 0.01, 'batch_size': 256, 'clip': 1.0}
+trial 28/30  val loss 0.0518  epochs  9  {'kind': 'gru', 'hidden': 256, 'layers': 4, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 64, 'clip': 1.0}
+trial 29/30  val loss 0.0492  epochs 17  {'kind': 'transformer', 'hidden': 128, 'layers': 3, 'dropout': 0.3, 'bidirectional': False, 'lr': 0.0003, 'weight_decay': 0.01, 'batch_size': 128, 'clip': 1.0}
+trial 30/30  val loss 0.0457  epochs 11  {'kind': 'gru', 'hidden': 256, 'layers': 3, 'dropout': 0.2, 'bidirectional': True, 'lr': 0.0001, 'weight_decay': 0.001, 'batch_size': 64, 'clip': 1.0}
+best setting: {'kind': 'gru', 'hidden': 512, 'layers': 2, 'dropout': 0.3, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.0001, 'batch_size': 128, 'clip': 1.0} | val loss 0.0455
+zero-shot: RMSE 104.4 +/- 1.1 kW
+                                      method   k  RMSE (kW)  RMSE std  nRMSE  gain over few-shot (kW)
+             few-shot (Amherst windows only)  10     42.526     3.885  0.322                    0.000
+          fine-tuning, all layers, lr 0.0001  10     47.655    12.914  0.361                   -5.129
+           fine-tuning, all layers, lr 0.001  10     32.694     5.050  0.248                    9.832
+           fine-tuning, head only, lr 0.0001  10     37.686     1.781  0.285                    4.840
+            fine-tuning, head only, lr 0.001  10     35.497     1.149  0.269                    7.029
+              recalibration (scale + offset)  10     25.524     2.977  0.193                   17.001
+zero-shot (Davis network, no Amherst labels)  10    104.409     1.081  0.791                  -61.883
+             few-shot (Amherst windows only)  50     29.703     3.328  0.225                    0.000
+          fine-tuning, all layers, lr 0.0001  50     27.091     0.956  0.205                    2.612
+           fine-tuning, all layers, lr 0.001  50     23.044     1.134  0.175                    6.659
+           fine-tuning, head only, lr 0.0001  50     26.664     1.567  0.202                    3.039
+            fine-tuning, head only, lr 0.001  50     26.036     1.158  0.197                    3.667
+              recalibration (scale + offset)  50     21.356     0.377  0.162                    8.348
+zero-shot (Davis network, no Amherst labels)  50    104.409     1.081  0.791                  -74.706
+             few-shot (Amherst windows only) 100     26.015     1.457  0.197                    0.000
+          fine-tuning, all layers, lr 0.0001 100     24.836     0.389  0.188                    1.178
+           fine-tuning, all layers, lr 0.001 100     22.780     0.827  0.173                    3.234
+           fine-tuning, head only, lr 0.0001 100     24.918     0.828  0.189                    1.097
+            fine-tuning, head only, lr 0.001 100     25.619     0.172  0.194                    0.395
+              recalibration (scale + offset) 100     21.776     0.615  0.165                    4.238
+zero-shot (Davis network, no Amherst labels) 100    104.409     1.081  0.791                  -78.395

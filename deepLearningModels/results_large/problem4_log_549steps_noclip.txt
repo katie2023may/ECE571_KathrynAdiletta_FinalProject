@@ -1,0 +1,18 @@
+﻿======================================================================
+Problem 4 (deep): semi-supervised sky classification
+device: cuda | GPU: NVIDIA GeForce RTX 3050 Laptop GPU | QUICK mode: False
+======================================================================
+windows: train (9633, 12, 28) | test (2412, 12, 28)
+reusing the saved architecture search: {'kind': 'gru', 'hidden': 256, 'layers': 4, 'dropout': 0.1, 'bidirectional': True, 'lr': 0.001, 'weight_decay': 0.01, 'batch_size': 128, 'clip': 1.0, 'balanced': False} | best epoch 9
+training steps per run: 549 (best epoch 9 x 61 steps per epoch)
+100% of labels: macro-F1 0.747 +/- 0.024
+p = 0.1 | supervised-only 0.722 +/- 0.022 | consistency 0.737 +/- 0.003 | gain +0.015
+p = 0.3 | supervised-only 0.752 +/- 0.009 | consistency 0.755 +/- 0.015 | gain +0.003
+p = 0.5 | supervised-only 0.762 +/- 0.012 | consistency 0.761 +/- 0.005 | gain -0.001
+                                  method  labeled fraction  macro-F1   std   gain
+           deep network, supervised-only               0.1     0.722 0.022    NaN
+deep network, consistency regularization               0.1     0.737 0.003  0.015
+           deep network, supervised-only               0.3     0.752 0.009    NaN
+deep network, consistency regularization               0.3     0.755 0.015  0.003
+           deep network, supervised-only               0.5     0.762 0.012    NaN
+deep network, consistency regularization               0.5     0.761 0.005 -0.001

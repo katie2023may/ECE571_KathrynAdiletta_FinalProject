@@ -137,6 +137,36 @@ problem,family,task,method,setting,metric,mean,std,source_file
 2,deep,forecast,tuned 2-layer 512-unit GRU over 12 rows,Davis 3yr,RMSE,14.0046790740052,0.297682119575543,deepLearningModels/results_large/problem2_forecast_results.csv
 2,deep,forecast,tuned 2-layer 512-unit GRU over 12 rows,Davis 3yr,nRMSE,0.0548440961572193,0.0011657608649233,deepLearningModels/results_large/problem2_forecast_results.csv
 2,deep,forecast,tuned 2-layer 512-unit GRU over 12 rows,Davis 3yr,MAE,7.658633420031283,0.344278834018894,deepLearningModels/results_large/problem2_forecast_results.csv
+2,classical,ablation: 3yr vs 6yr training,Baseline (guess the average),"Davis, trained on 3 years",RMSE,67.82170929415858,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Baseline (guess the average),"Davis, trained on 3 years",nRMSE,0.2655983993935274,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Baseline (guess the average),"Davis, trained on 3 years",MAE,59.13217314578084,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Baseline (guess the average),"Davis, trained on 6 years",RMSE,67.69454515102574,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Baseline (guess the average),"Davis, trained on 6 years",nRMSE,0.2651004085108464,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Baseline (guess the average),"Davis, trained on 6 years",MAE,58.80797626612254,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Linear regression,"Davis, trained on 3 years",RMSE,13.135404816977154,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Linear regression,"Davis, trained on 3 years",nRMSE,0.051439908122098,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Linear regression,"Davis, trained on 3 years",MAE,7.432924085672992,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Linear regression,"Davis, trained on 6 years",RMSE,13.90564652559085,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Linear regression,"Davis, trained on 6 years",nRMSE,0.0544562721607371,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Linear regression,"Davis, trained on 6 years",MAE,7.998032440060506,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,KNN k=5,"Davis, trained on 3 years",RMSE,14.57273792779855,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,KNN k=5,"Davis, trained on 3 years",nRMSE,0.0570686865413167,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,KNN k=5,"Davis, trained on 3 years",MAE,9.108464573797676,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,KNN k=5,"Davis, trained on 6 years",RMSE,13.36234411377866,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,KNN k=5,"Davis, trained on 6 years",nRMSE,0.0523286311374462,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,KNN k=5,"Davis, trained on 6 years",MAE,7.964249761194031,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Random forest,"Davis, trained on 3 years",RMSE,12.098970669816676,0.0161911741274469,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Random forest,"Davis, trained on 3 years",nRMSE,0.0473811007958378,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Random forest,"Davis, trained on 3 years",MAE,5.757253280486449,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Random forest,"Davis, trained on 6 years",RMSE,12.070284497341088,0.0453557664442124,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Random forest,"Davis, trained on 6 years",nRMSE,0.0472687621129362,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,Random forest,"Davis, trained on 6 years",MAE,5.673076212133775,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,"MLP (64,32)","Davis, trained on 3 years",RMSE,13.158277368147878,0.2651034768899301,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,"MLP (64,32)","Davis, trained on 3 years",nRMSE,0.0515294799280023,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,"MLP (64,32)","Davis, trained on 3 years",MAE,7.445628228973523,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,"MLP (64,32)","Davis, trained on 6 years",RMSE,12.511743830223734,0.4965553138663346,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,"MLP (64,32)","Davis, trained on 6 years",nRMSE,0.0489975727464521,,problem2_results/ablation_years_davis.csv
+2,classical,ablation: 3yr vs 6yr training,"MLP (64,32)","Davis, trained on 6 years",MAE,6.866568312863069,,problem2_results/ablation_years_davis.csv
 3,classical,sky (logistic regression on the compressed inputs),raw (28 features),Davis 3yr,balanced accuracy,0.8372866046443143,,problem3_results/sky_results.csv
 3,classical,sky (logistic regression on the compressed inputs),raw (28 features),Davis 3yr,accuracy,0.9262023217247096,,problem3_results/sky_results.csv
 3,classical,sky (logistic regression on the compressed inputs),PCA d=2,Davis 3yr,balanced accuracy,0.6702213924135116,,problem3_results/sky_results.csv

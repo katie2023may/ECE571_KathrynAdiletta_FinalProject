@@ -6,10 +6,23 @@ Five problems on the NSRDB/PV spreadsheet `Further Consolidated Data, HnL.xlsx`.
 | # | Problem | Classical script (run from this folder) | Deep script (in `deepLearningModels/`) |
 |---|---|---|---|
 | 1 | Supervised classification (sky class, power regime) | `problem1_supervisedClassification.py` | `problem1_deep.py` |
-| 2 | Supervised regression (nowcast, forecast, cross-city) | `problem2_supervisedRegression.py` | `problem2_deep.py` |
+| 2 | Supervised regression (nowcast, forecast, cross-city, 3-year vs 6-year ablation) | `problem2_supervisedRegression.py`, `problem2_ablation_years.py` | `problem2_deep.py` |
 | 3 | Dimension reduction (PCA, autoencoder, t-SNE) | `problem3_dimensionReduction.py` | `problem3_deep.py` |
 | 4 | Semi-supervised learning (10/30/50% labels) | `problem4_semisupervisedLearning.py`, `problem4_deepSelfTraining.py`, `problem4_plotFigure.py` | `problem4_deep.py` |
 | 5 | Transfer learning (Davis -> Amherst) | `problem5_TransferLearning.py` | `problem5_deep.py` |
+
+## Quick start for reviewers
+
+```
+pip install -r requirements.txt
+python problem1_supervisedClassification.py      # about a minute on a CPU; repeat for problem2 ... problem5
+python build_results.py                          # collects every metric into results.csv / results.json
+```
+
+Run the scripts from this folder with `Further Consolidated Data, HnL.xlsx` beside them. Results are written to the `problemN_results/`
+folders and compared with the saved copies. `problem2_ablation_years.py` takes about 6 minutes on a CPU. The deep models
+(`deepLearningModels/`, GPU recommended) are optional; their saved results are already in `deepLearningModels/results_large/`.
+Details are below.
 
 ## 1. Environment
 
@@ -36,6 +49,7 @@ cd "<path to>\MachineLearning_FinalProject"
 # Classical models
 python problem1_supervisedClassification.py      # -> problem1_results/
 python problem2_supervisedRegression.py          # -> problem2_results/
+python problem2_ablation_years.py                # -> problem2_results/ablation_years_davis.csv (3-year vs 6-year training, about 6 min on a CPU)
 python problem3_dimensionReduction.py            # -> problem3_results/
 python problem4_semisupervisedLearning.py        # -> problem4_results/  (logistic, KNN, self-training, label spreading)
 python problem4_deepSelfTraining.py              # -> problem4_results/results_problem4_deep.csv (small PyTorch network, self-training)
@@ -103,9 +117,10 @@ Problem 4 deep backups in `results_large/`: `*_549steps_noclip.*` and `*_3000ste
   The conclusion (no reliable gain from unlabeled data) holds in all three.
 - **Problem 5 zero-shot error.** The zero-shot Davis models have a very large error on Amherst (RMSE 104 kW for the deep GRU, 131 kW for the
   small network). The few-shot and recalibration rows show how much of it a handful of Amherst labels removes. See the report for the discussion.
-- **Not run.** The 3-year versus 6-year training comparison (a spec ablation) was not run; Davis 6-year is used only as the Problem 5 source.
-- **`ml_project-...` folder and zip, `deep_colab_project.zip`.** Downloaded Colab copies, not needed to run anything. The Colab zip is older
-  than the current `common.py` and `problem4_deep.py`.
+- **3-year vs 6-year ablation.** `problem2_ablation_years.py` trains the classical regression models on the Davis 3-year training rows
+  or on all 6-year rows before the test period (21,700 rows), and scores both on the same 2,412 Davis test rows (the last 20% of the 3-year
+  sheet). It checks that the last 12,056 rows of the 6-year sheet equal the 3-year sheet. Output: `problem2_results/ablation_years_davis.csv`
+  (also in `results.csv`, task "ablation: 3yr vs 6yr training"). Only the classical models were run for this ablation.
 
 ## 6. AI assistance disclosure
 

@@ -76,6 +76,14 @@ for city in ("Huron", "La_Jolla", "Santa_Barbara"):
              HERE / "problem2_results" / f"results_Davis_to_{city}.csv")
 for task in ("nowcast", "forecast"):
     add_mean_std(2, "deep", task, deep_name(f"problem2_{task}"), "Davis 3yr", DEEP / f"problem2_{task}_results.csv")
+# 3-year vs 6-year ablation: the same Davis test rows, scored after training on 3 years or on 6 years of history.
+abl_path = HERE / "problem2_results" / "ablation_years_davis.csv"
+for _, r in pd.read_csv(abl_path).iterrows():
+    for years in ("3yr", "6yr"):
+        for metric, std_col in (("RMSE", "RMSE_%s_std" % years), ("nRMSE", None), ("MAE", None)):
+            std = r[std_col] if std_col and pd.notna(r[std_col]) else None
+            add(2, "classical", "ablation: 3yr vs 6yr training", r["Model"], "Davis, trained on " + years.replace("yr", " years"),
+                metric, r["%s_%s" % (metric, years)], std, abl_path.relative_to(HERE).as_posix())
 
 # ------------------------------------------------------------------ Problem 3: dimension reduction
 p3 = HERE / "problem3_results"

@@ -112,7 +112,7 @@ Problem 4 deep backups in `results_large/`: `*_549steps_noclip.*` and `*_3000ste
 ## 5. Notes a reader should know
 
 - **Problem 4 deep final run.** The final `results_large/problem4_results.csv` uses `REUSE_ARCH=1` (the saved architecture search) with
-  549 training steps, class weights and gradient clipping 1.0 as tuned. An earlier run ignored the tuned clipping; it is kept as
+  549 training steps and gradient clipping 1.0 as tuned (no class weights). An earlier run ignored the tuned clipping; it is kept as
   `*_549steps_noclip.*`, and the first 3,000-step version as `*_3000steps.*`. `$env:P4_STEPS = "3000"` reproduces the 3,000-step version.
   The conclusion (no reliable gain from unlabeled data) holds in all three.
 - **Problem 5 zero-shot error.** The zero-shot Davis models have a very large error on Amherst (RMSE 104 kW for the deep GRU, 131 kW for the
